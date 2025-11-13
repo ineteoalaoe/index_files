@@ -1,0 +1,17 @@
+//Mensajes de alerta Espa?l
+//----------------------------------------------------------------
+//Creacion de vector
+var msj = [];
+//---------------------------------------------------------------
+//Mensaje General
+msj[0] = 'Por favor verifica tu información:'; 
+//Mensaje nombre vacio
+msj[1] = 'Por favor ingresa tu nombre.';
+//Mensaje email vacio
+msj[2] = 'Por favor ingresa tu correo electrónico.';
+//Mensaje telefono vacio
+msj[3] = 'Por favor ingresa tu teléfono.';
+//Mensaje contactar vacio
+msj[4] = 'Por favor selecciona por donde podemos contactarte.';
+//Mensaje mensaje vacio
+msj[5] = 'Escríbenos un mensaje.';
